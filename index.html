@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Wave Solutions - Business Landing Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="prime-wave-logo.svg" alt="Prime Wave Solutions" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Prime Wave<br>Solutions Ltd</h1>
+                <p>Your trusted partner for international business solutions, currency exchange, and cross-border services across the globe.</p>
+            </div>
+            <div class="hero-illustration">
+                <div class="globe-container">
+                    <div class="globe">
+                        <!-- Globe sphere -->
+                        <div class="globe-sphere">
+                            <!-- Latitude lines -->
+                            <div class="latitude-line" style="top: 20%"></div>
+                            <div class="latitude-line" style="top: 40%"></div>
+                            <div class="latitude-line equator" style="top: 50%"></div>
+                            <div class="latitude-line" style="top: 60%"></div>
+                            <div class="latitude-line" style="top: 80%"></div>
+                            
+                            <!-- Longitude lines -->
+                            <div class="longitude-line" style="left: 20%"></div>
+                            <div class="longitude-line" style="left: 40%"></div>
+                            <div class="longitude-line meridian" style="left: 50%"></div>
+                            <div class="longitude-line" style="left: 60%"></div>
+                            <div class="longitude-line" style="left: 80%"></div>
+                            
+                            <!-- Connection points -->
+                            <div class="connection-point" style="top: 30%; left: 45%"></div>
+                            <div class="connection-point" style="top: 45%; left: 60%"></div>
+                            <div class="connection-point" style="top: 55%; left: 35%"></div>
+                            <div class="connection-point" style="top: 65%; left: 70%"></div>
+                            <div class="connection-point" style="top: 40%; left: 25%"></div>
+                            
+                            <!-- Animated connection lines -->
+                            <svg class="connection-lines" viewBox="0 0 400 400">
+                                <path class="connection-path" d="M180,120 Q200,180 240,180" />
+                                <path class="connection-path" d="M240,180 Q260,200 280,220" />
+                                <path class="connection-path" d="M180,120 Q160,160 140,220" />
+                                <path class="connection-path" d="M140,220 Q200,240 280,220" />
+                            </svg>
+                        </div>
+                        
+                        <!-- Glow effect -->
+                        <div class="globe-glow"></div>
+                    </div>
+                    
+                    <!-- Floating particles -->
+                    <div class="particle" style="top: 20%; left: 15%; animation-delay: 0s;"></div>
+                    <div class="particle" style="top: 60%; left: 80%; animation-delay: 1s;"></div>
+                    <div class="particle" style="top: 80%; left: 20%; animation-delay: 2s;"></div>
+                    <div class="particle" style="top: 40%; left: 85%; animation-delay: 1.5s;"></div>
+                    
+                    <!-- Service Notification Floaters -->
+                    <div class="service-floater" style="top: 15%; left: -10%; animation-delay: 0s;">
+                        <div class="floater-icon currency">
+                            <i class="fas fa-exchange-alt"></i>
+                        </div>
+                        <div class="floater-content">
+                            <h4>Currency Exchange</h4>
+                            <p>Transaction completed</p>
+                        </div>
+                        <div class="floater-check">
+                            <i class="fas fa-check"></i>
+                        </div>
+            </div>
+            
+                    <div class="service-floater" style="top: 45%; right: -12%; animation-delay: 2s;">
+                        <div class="floater-icon travel">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <div class="floater-content">
+                            <h4>Travel & Tours</h4>
+                            <p>Booking confirmed</p>
+                        </div>
+                        <div class="floater-check">
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="service-floater" style="top: 70%; left: -8%; animation-delay: 4s;">
+                        <div class="floater-icon supply">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <div class="floater-content">
+                            <h4>Supply Chain</h4>
+                            <p>Order in transit</p>
+                        </div>
+                        <div class="floater-check">
+                            <i class="fas fa-check"></i>
+                        </div>
+            </div>
+            
+                    <div class="service-floater" style="bottom: 15%; right: -15%; animation-delay: 6s;">
+                        <div class="floater-icon energy">
+                            <i class="fas fa-solar-panel"></i>
+                        </div>
+                        <div class="floater-content">
+                            <h4>Renewable Energy</h4>
+                            <p>Installation scheduled</p>
+                        </div>
+                        <div class="floater-check">
+                            <i class="fas fa-check"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About Prime Wave Solutions</h2>
+                    <p class="about-intro">Prime Wave Solutions offers a range of services including currency exchange, international payments, and the supply of quality goods from China. We connect global markets through reliable, secure, and transparent solutions that empower businesses and individuals to trade and transact with confidence.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Trusted & Secure</h3>
+                                <p>Your transactions are protected with bank-level security and encryption.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Global Reach</h3>
+                                <p>Connect with markets worldwide through our extensive network.</p>
+            </div>
+        </div>
+        
+                        <div class="about-feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Transparent Solutions</h3>
+                                <p>Clear pricing and honest communication in every transaction.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="services-container">
+            <div class="section-header">
+                <h2>Our Services</h2>
+                <p>Comprehensive solutions for your business needs</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" fill="#E8ECFF"/>
+                            <!-- Dollar sign -->
+                            <path d="M32 12V52" stroke="#6B7FED" stroke-width="3" stroke-linecap="round"/>
+                            <path d="M38 18C38 18 34 15 28 15C22 15 20 19 20 23C20 27 22 29 28 29H36C42 29 44 31 44 35C44 39 42 43 36 43C30 43 26 40 26 40" stroke="#6B7FED" stroke-width="3" stroke-linecap="round" fill="none"/>
+                        </svg>
+                    </div>
+                    <h3>Currency Exchange</h3>
+                    <p>Trade USD, GBP, EUR & RMB with competitive rates. Pay bills in the UK, Dubai & China with ease.</p>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" fill="#FFE8F0"/>
+                            <circle cx="32" cy="32" r="16" stroke="#FF6B9D" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="10" stroke="#FF6B9D" stroke-width="2"/>
+                            <line x1="32" y1="16" x2="32" y2="12" stroke="#FF6B9D" stroke-width="2"/>
+                            <line x1="32" y1="52" x2="32" y2="48" stroke="#FF6B9D" stroke-width="2"/>
+                            <line x1="48" y1="32" x2="52" y2="32" stroke="#FF6B9D" stroke-width="2"/>
+                            <line x1="12" y1="32" x2="16" y2="32" stroke="#FF6B9D" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Cross-Border Solutions</h3>
+                    <p>Fast, transparent international transactions that connect businesses across borders seamlessly.</p>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" fill="#FFF4E8"/>
+                            <!-- Airplane body -->
+                            <path d="M16 32L28 24L38 28L52 20L54 22L42 32L38 36L28 40L26 38L30 30L16 32Z" fill="#FFB366"/>
+                            <!-- Airplane wings -->
+                            <path d="M28 24L20 28L22 30L30 26L28 24Z" fill="#FF9E5A"/>
+                            <path d="M28 40L20 36L22 34L30 38L28 40Z" fill="#FF9E5A"/>
+                            <!-- Airplane tail -->
+                            <path d="M50 20L54 16L56 18L52 22L50 20Z" fill="#FFB366"/>
+                            <!-- Flight path lines -->
+                            <path d="M8 48C12 46 16 44 20 42" stroke="#FFD6A0" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+                            <path d="M10 52C14 50 18 48 22 46" stroke="#FFD6A0" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2 2"/>
+                        </svg>
+                    </div>
+                    <h3>Travel & Tours</h3>
+                    <p>Smooth trips, visas & logistics made easy. We handle all your travel needs from planning to execution.</p>
+                </div>
+
+                <!-- Service Card 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" fill="#E8FFF4"/>
+                            <rect x="20" y="24" width="24" height="20" rx="2" stroke="#4CAF50" stroke-width="2"/>
+                            <path d="M28 24V20C28 18.9 28.9 18 30 18H34C35.1 18 36 18.9 36 20V24" stroke="#4CAF50" stroke-width="2"/>
+                            <line x1="20" y1="32" x2="44" y2="32" stroke="#4CAF50" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Chinese Goods & Supply</h3>
+                    <p>Direct import solutions connecting you with quality Chinese manufacturers and suppliers.</p>
+                </div>
+
+                <!-- Service Card 5 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" fill="#FFF9E8"/>
+                            <rect x="16" y="22" width="32" height="20" rx="2" stroke="#FFC107" stroke-width="2"/>
+                            <line x1="22" y1="28" x2="26" y2="28" stroke="#FFC107" stroke-width="2"/>
+                            <line x1="30" y1="28" x2="34" y2="28" stroke="#FFC107" stroke-width="2"/>
+                            <line x1="38" y1="28" x2="42" y2="28" stroke="#FFC107" stroke-width="2"/>
+                            <line x1="22" y1="34" x2="26" y2="34" stroke="#FFC107" stroke-width="2"/>
+                            <line x1="30" y1="34" x2="34" y2="34" stroke="#FFC107" stroke-width="2"/>
+                            <line x1="38" y1="34" x2="42" y2="34" stroke="#FFC107" stroke-width="2"/>
+                            <path d="M26 16L32 10L38 16" stroke="#FFC107" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Renewable Energy</h3>
+                    <p>Affordable solar solutions for sustainable power. Embrace clean energy with our comprehensive solutions.</p>
+                </div>
+
+                <!-- Service Card 6 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" fill="#F0E8FF"/>
+                            <path d="M32 18C24 18 18 24 18 32C18 40 24 46 32 46C40 46 46 40 46 32" stroke="#9C27B0" stroke-width="2"/>
+                            <circle cx="32" cy="32" r="6" fill="#9C27B0"/>
+                            <path d="M42 22L46 18M46 18L50 22M46 18V26" stroke="#9C27B0" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+            </div>
+                    <h3>Business Consulting</h3>
+                    <p>Strategic guidance and expert advice to help your business grow and succeed in global markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+                    
+                    <div class="contact-details">
+                    <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20 10C20 16 12 22 12 22C12 22 4 16 4 10C4 7.87827 4.84285 5.84344 6.34315 4.34315C7.84344 2.84285 9.87827 2 12 2C14.1217 2 16.1566 2.84285 17.6569 4.34315C19.1571 5.84344 20 7.87827 20 10Z" stroke="#6B7FED" stroke-width="2"/>
+                                    <circle cx="12" cy="10" r="3" stroke="#6B7FED" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Address</h4>
+                                <p>Prime Wave Solutions Limited<br>AMAC Plaza, Sultan Abubakar Way<br>Wuse Zone 3, Abuja, Nigeria</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 8L10.89 13.26C11.2187 13.4793 11.6049 13.5963 12 13.5963C12.3951 13.5963 12.7813 13.4793 13.11 13.26L21 8M5 19H19C19.5304 19 20.0391 18.7893 20.4142 18.4142C20.7893 18.0391 21 17.5304 21 17V7C21 6.46957 20.7893 5.96086 20.4142 5.58579C20.0391 5.21071 19.5304 5 19 5H5C4.46957 5 3.96086 5.21071 3.58579 5.58579C3.21071 5.96086 3 6.46957 3 7V17C3 17.5304 3.21071 18.0391 3.58579 18.4142C3.96086 18.7893 4.46957 19 5 19Z" stroke="#6B7FED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>info.primewaveltd@gmail.com</p>
+                    </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M3 5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H17C8.71573 21 2 14.2843 2 6V4C2 3.46957 2.21071 2.96086 2.58579 2.58579C2.96086 2.21071 3.46957 2 4 2H7.27924C7.70967 2 8.09181 2.27543 8.22792 2.68377L9.72568 7.17721C9.88312 7.64932 9.66938 8.16531 9.22426 8.38787L6.96701 9.5165C8.06925 11.9612 10.0388 13.9308 12.4835 15.033L13.6121 12.7757C13.8347 12.3306 14.3507 12.1169 14.8228 12.2743L19.3162 13.7721C19.7246 13.9082 20 14.2903 20 14.7208V18C20 18.5304 19.7893 19.0391 19.4142 19.4142C19.0391 19.7893 18.5304 20 18 20H16" stroke="#6B7FED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Phone</h4>
+                                <p>+234 704 599 6831</p>
+                    </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="9" stroke="#6B7FED" stroke-width="2"/>
+                                    <path d="M12 7V12L15 15" stroke="#6B7FED" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Business Hours</h4>
+                                <p>Mon - Fri: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM</p>
+                    </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-wrapper">
+                    <h3>Send us a Message</h3>
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mnjloeww" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">First Name *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                        <div class="form-group">
+                                <label for="lastName">Last Name *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                        <div class="form-group">
+                                <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service" name="service">
+                                <option value="">Select a service</option>
+                                <option value="currency">Currency Exchange</option>
+                                <option value="cross-border">Cross-Border Solutions</option>
+                                <option value="travel">Travel & Tours</option>
+                                <option value="supply">Chinese Goods & Supply</option>
+                                <option value="energy">Renewable Energy</option>
+                                <option value="consulting">Business Consulting</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+
+                        <!-- Honeypot field for spam protection (hidden from users) -->
+                        <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
+
+                        <button type="submit" class="btn-submit" id="submitBtn">Send Message</button>
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="prime-wave-logo.svg" alt="Prime Wave Solutions" class="footer-logo-img">
+                    <p>Your trusted partner for international business solutions.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Currency Exchange</a></li>
+                            <li><a href="#services">Travel & Tours</a></li>
+                            <li><a href="#services">Supply Chain</a></li>
+                            <li><a href="#services">Renewable Energy</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Follow Us</h4>
+                <div class="social-links">
+                            <a href="#" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="Twitter">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                                </svg>
+                            </a>
+                            <a href="#" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
+                                    <circle cx="4" cy="4" r="2"/>
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/primewavegroup" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                    <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> Prime Wave Solutions Limited. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/2347045996831?text=Hello%20Prime%20Wave%20Solutions%2C%20I%27d%20like%20to%20enquire%20about%20your%20services."
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat with us on WhatsApp">
+        <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M16.001 3C9.373 3 4 8.373 4 15c0 2.385.696 4.605 1.893 6.479L4 29l7.737-1.853A11.946 11.946 0 0 0 16.001 27C22.629 27 28 21.627 28 15S22.629 3 16.001 3zm0 21.818a9.79 9.79 0 0 1-4.989-1.362l-.357-.213-4.591 1.099 1.122-4.475-.232-.367A9.78 9.78 0 0 1 6.182 15c0-5.413 4.406-9.818 9.819-9.818 5.412 0 9.817 4.405 9.817 9.818 0 5.413-4.405 9.818-9.817 9.818zm5.382-7.354c-.296-.148-1.751-.864-2.022-.962-.271-.099-.469-.148-.667.148-.197.296-.766.962-.939 1.16-.173.197-.346.222-.642.074-.296-.148-1.249-.46-2.379-1.466-.879-.784-1.473-1.752-1.646-2.048-.173-.296-.018-.456.13-.604.133-.133.296-.346.444-.519.148-.173.197-.296.296-.494.099-.197.05-.371-.025-.519-.074-.148-.667-1.609-.914-2.205-.241-.579-.486-.5-.667-.51l-.568-.01a1.094 1.094 0 0 0-.79.371c-.271.296-1.038 1.014-1.038 2.473 0 1.46 1.063 2.87 1.211 3.067.148.197 2.092 3.196 5.07 4.484.708.306 1.261.488 1.692.625.711.226 1.358.194 1.87.118.571-.085 1.751-.716 1.998-1.408.247-.692.247-1.285.173-1.408-.074-.123-.271-.197-.567-.345z"/>
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
